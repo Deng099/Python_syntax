@@ -1,0 +1,3 @@
+Second, let’s check that javac and java are working. 
+javac and java allow Command Line Compilation, or in other words, the ability to run Java programs directly from the command line. 
+In practice, most developers run Java programs through an IDE like IntelliJ, so we won’t be using command line compilation for much this semester other than testing your setup. Start by running the following commands at your terminal.
